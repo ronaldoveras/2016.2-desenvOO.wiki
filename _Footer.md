@@ -1,0 +1,1 @@
+Só se aprende a programar, programando. Não adianta ler livros sem prática.
